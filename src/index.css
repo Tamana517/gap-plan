@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --panel-bg: 10 13 19;
+  --panel-surface: 18 22 31;
+  --panel-raised: 26 32 43;
+  --panel-line: 36 44 58;
+  --ink: 232 236 241;
+  --ink-muted: 139 148 167;
+  --ink-faint: 91 100 120;
+  color-scheme: dark;
+  --chart-grid: 36 44 58;
+  --chart-text: 91 100 120;
+  --chart-surface: 26 32 43;
+}
+
+:root[data-theme="light"] {
+  --panel-bg: 247 249 252;
+  --panel-surface: 255 255 255;
+  --panel-raised: 241 244 248;
+  --panel-line: 220 226 234;
+  --ink: 21 28 39;
+  --ink-muted: 88 101 119;
+  --ink-faint: 119 132 151;
+  color-scheme: light;
+  --chart-grid: 220 226 234;
+  --chart-text: 119 132 151;
+  --chart-surface: 241 244 248;
+}
+
+html, body, #root { height: 100%; }
+body { background: rgb(var(--panel-bg)); color: rgb(var(--ink)); }
+* { scrollbar-width: thin; scrollbar-color: rgb(var(--panel-line)) transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background: rgb(var(--panel-line)); border-radius: 8px; }
+button, input, select { font: inherit; }
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid rgb(47 143 202 / .45); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
