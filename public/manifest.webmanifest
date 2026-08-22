@@ -1,0 +1,9 @@
+{
+  "name": "GapPlan",
+  "short_name": "GapPlan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0D13",
+  "theme_color": "#0A0D13",
+  "description": "Turn free gaps into progress."
+}
