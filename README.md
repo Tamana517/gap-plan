@@ -9,7 +9,7 @@ It combines deadline urgency, workload, realistic capacity, and energy level.
 The result is an explainable plan that turns 20–60 minute gaps between classes
 into useful progress without pretending every free minute has the same value.
 
-## Why this can win a hackathon
+## Why this is different?
 
 Most student planners schedule tasks against a clock. GapPlan schedules them
 against **capacity**.
@@ -34,7 +34,7 @@ Its differentiators are:
 - **Production polish:** route code-splitting, favicon, web manifest, reduced
   motion support, keyboard/focus-friendly controls, and defensive validation.
 
-## The 60-second judge demo
+## Demo Run
 
 1. Open the app and click **⚡ Load demo data**.
 2. Show **My Tasks**:
@@ -58,8 +58,6 @@ Its differentiators are:
      is kept separate.
 7. Open **Dashboard**.
    - Show pressure trending down and gap utilization trending up.
-
-### The one-line pitch
 
 **"GapPlan doesn't create more time for students — it makes the time they
 already have usable."**
@@ -91,8 +89,7 @@ The frontend calls `/api/breakdown`. The Vercel function calls Anthropic when
 `ANTHROPIC_API_KEY` is configured. If the API is unavailable, the frontend
 automatically falls back to a deterministic gap-sized breakdown.
 
-This means **AI is an enhancement, not a single point of failure** during a
-hackathon demo.
+This means **AI is an enhancement, not a single point of failure.**
 
 ## Timetable CSV
 
@@ -171,7 +168,5 @@ gapplan-react/
 ├── index.html
 └── vercel.json
 ```
-
-## Hackathon pitch
 
 **Turn your free time into your next best action.** GapPlan matches available study gaps with the work that needs attention most. Its risk model uses actual time left, remaining work, and usable capacity before a deadline — so two tasks with the same deadline can have different risk. Logged progress and overruns update the remaining work instead of assuming the original estimate was perfect.
